@@ -1,0 +1,114 @@
+/* ------------------------------------------------ */
+/* Dashboard Cards */
+/* Used in Investor, Fundraiser and Admin dashboards */
+/* ------------------------------------------------ */
+
+.dashboard-card {
+  border-radius: var(--border-radius);
+  padding: 2rem;
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.9);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  transition: var(--transition);
+  font-weight: 500;
+}
+
+.dashboard-card:hover {
+  transform: translateY(-4px);
+  box-shadow: 0px 6px 18px rgba(0,0,0,0.1);
+}
+
+/* Light colors */
+
+.card-blue {
+  background-color: #e3f2fd;
+}
+
+.card-green {
+  background-color: #e8f5e9;
+}
+
+.card-yellow {
+  background-color: #fff3cd;
+}
+
+.card-purple {
+  background-color: #ede7f6;
+}
+
+.card-pink {
+  background-color: #fce4ec;
+}
+
+/* ------------------------------------------------ */
+/* Tables */
+/* ------------------------------------------------ */
+
+.dashboard-table {
+  border-radius: 10px;
+  overflow: hidden;
+}
+
+.dashboard-table thead {
+  background-color: #f8f9fa;
+}
+
+.dashboard-table tbody tr:hover {
+  background-color: #f1f3f5;
+}
+
+.navbar {
+  background: linear-gradient(90deg,#6388c2,#0c2147);
+}
+
+.hero-section {
+  padding: 80px 0;
+  background: linear-gradient(135deg, #f5f9ff, #eef4ff);
+}
+
+.hero-title {
+  font-size: 48px;
+  font-weight: 700;
+}
+
+.hero-text {
+  font-size: 18px;
+  color: #666;
+}
+
+.auth-page {
+  min-height: 90vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg,#f5f9ff,#e9f0ff);
+}
+
+.auth-card {
+  width: min(90vw, 420px);
+  padding: 2.5rem;
+  border-radius: var(--border-radius);
+  backdrop-filter: blur(20px);
+  background: rgba(255, 255, 255, 0.95);
+  box-shadow: var(--shadow-lg);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+}
+
+.auth-card h3 {
+  font-weight: 600;
+  margin-bottom: 25px;
+  text-align: center;
+}
+
+.auth-input {
+  border-radius: 8px;
+  padding: 10px;
+}
+
+.auth-btn {
+  width: 100%;
+  margin-top: 15px;
+  padding: 10px;
+  border-radius: 8px;
+  font-weight: 500;
+}

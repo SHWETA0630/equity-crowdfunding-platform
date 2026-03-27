@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36327.8 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "EquityCrowdfunding.API", "EquityCrowdfunding.API\EquityCrowdfunding.API.csproj", "{F4EE94F4-FAB7-457F-AB13-71C02B560BAE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F4EE94F4-FAB7-457F-AB13-71C02B560BAE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F4EE94F4-FAB7-457F-AB13-71C02B560BAE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F4EE94F4-FAB7-457F-AB13-71C02B560BAE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F4EE94F4-FAB7-457F-AB13-71C02B560BAE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {06921A26-6951-4C13-9436-F9FE56D9A4C2}
+	EndGlobalSection
+EndGlobal

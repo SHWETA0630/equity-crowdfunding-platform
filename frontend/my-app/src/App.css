@@ -1,0 +1,112 @@
+/* Enhanced Custom UI styling */
+
+.card {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+}
+
+.card img {
+  height: 200px;
+  object-fit: cover;
+  transition: var(--transition);
+}
+
+.card:hover img {
+  transform: scale(1.05);
+}
+
+.card-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 600;
+  color: #2c3e50;
+  margin-bottom: 0.75rem;
+}
+
+.navbar-brand {
+  font-size: clamp(1.5rem, 4vw, 2rem);
+}
+
+/* Enhanced hover for all cards */
+.card {
+  position: relative;
+  overflow: hidden;
+}
+
+.card::before {
+  content: '';
+  position: absolute;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 4px;
+  background: linear-gradient(90deg, var(--primary-color), var(--success-color));
+  transform: scaleX(0);
+  transition: var(--transition);
+}
+
+.card:hover::before {
+  transform: scaleX(1);
+}
+
+.card:hover {
+  border-color: transparent;
+}
+
+.progress {
+  height: 10px;
+  border-radius: 10px;
+  background: rgba(0,0,0,0.1);
+  overflow: hidden;
+}
+
+.progress-bar {
+  background: linear-gradient(90deg, var(--success-color), #20c997);
+  border-radius: 10px;
+  transition: var(--transition);
+}
+
+/* Dashboard cards glow */
+.dashboard-card {
+  position: relative;
+}
+
+.dashboard-card::after {
+  content: '';
+  position: absolute;
+  top: -2px;
+  left: -2px;
+  right: -2px;
+  bottom: -2px;
+  background: linear-gradient(45deg, var(--primary-color), var(--info-color), var(--success-color));
+  border-radius: calc(var(--border-radius) + 2px);
+  z-index: -1;
+  opacity: 0;
+  transition: var(--transition);
+}
+
+.dashboard-card:hover::after {
+  opacity: 1;
+  animation: pulseGlow 1.5s infinite;
+}
+
+/* Tables */
+.table {
+  border-radius: var(--border-radius);
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+}
+
+.table th {
+  background: linear-gradient(135deg, var(--primary-color), var(--primary-dark));
+  color: white;
+  font-weight: 600;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+  background-color: rgba(13,110,253,0.03);
+}
+
+.table-hover tbody tr:hover {
+  background-color: rgba(13,110,253,0.08);
+  transform: scale(1.01);
+}
